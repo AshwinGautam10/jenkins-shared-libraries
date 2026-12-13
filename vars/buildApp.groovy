@@ -1,3 +1,4 @@
 def call() {
-    echo 'Building application using Shared Library'
+    echo 'Building Docker Image'
+    sh 'docker compose build'
 }
